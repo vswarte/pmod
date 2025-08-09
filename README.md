@@ -3,6 +3,19 @@ FromSoftware static data runtime manipulation library.
 
 "pmod" originally stood for "param-mod", but the scope has since grown to include data other than param tables, like the fmg string archive format.
 
+## Why would I use this?
+Maybe you want to add a completely new param row or FMG entry, or patch/remove existing ones.
+
+## Where can I use this?
+- [ ] Dark Souls 1
+- [ ] Dark Souls 2
+- [ ] Bloodborne
+- [x] Dark Souls 3
+- [x] Sekiro
+- [x] Elden Ring
+- [x] Armored Core 6
+- [x] Elden Ring: Nightreign
+
 ## License
 Licensed under either of
 
